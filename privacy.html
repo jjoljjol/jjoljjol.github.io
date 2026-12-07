@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개인정보처리방침 · AIorSI</title>
+    <meta name="description"
+        content="jjoljjol.github.io 전체에 적용되는 개인정보처리방침. 사이트가 직접 수집하는 정보가 없다는 점, 공개 게시판(GitHub Issues)과 베타 신청 폼의 처리 범위, Google AdSense 쿠키와 맞춤형 광고 거부 방법을 안내합니다." />
+    <meta name="theme-color" content="#f7faf8">
+    <link rel="canonical" href="https://jjoljjol.github.io/privacy.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="개인정보처리방침 · AIorSI">
+    <meta property="og:url" content="https://jjoljjol.github.io/privacy.html">
+    <meta property="og:site_name" content="AIorSI">
+
+    <!-- Google AdSense 소유권 확인 -->
+    <meta name="google-adsense-account" content="ca-pub-9123074917105769" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9123074917105769"
+        crossorigin="anonymous"></script>
+
+    <style>
+        :root {
+            --bg: #f7faf8;
+            --surface: #ffffff;
+            --surface-2: #fbfdfc;
+            --ink: #0e1f1a;
+            --ink-2: #41544e;
+            --ink-3: #5c6f69;
+            --line: rgba(14, 31, 26, 0.10);
+            --line-soft: rgba(14, 31, 26, 0.06);
+            --mint: #0f9f78;
+            --mint-ink: #0a6c51;
+            --mint-soft: #e6f8f0;
+            --radius: 22px;
+            --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic",
+                "Noto Sans KR", "Helvetica Neue", Arial, sans-serif;
+            --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: var(--font);
+            font-size: 17px;
+            line-height: 1.72;
+            letter-spacing: -0.005em;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: var(--mint-ink);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(15, 159, 120, 0.35);
+        }
+
+        a:hover {
+            color: var(--mint);
+            border-bottom-color: var(--mint);
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--mint);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 clamp(20px, 5vw, 40px) 72px;
+        }
+
+        .bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 18px clamp(20px, 5vw, 40px);
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--ink);
+            border: 0;
+        }
+
+        .brand-mark {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            display: grid;
+            place-items: center;
+            font-size: 11px;
+            font-weight: 800;
+            color: #fff;
+            background: var(--ink);
+        }
+
+        .brand em {
+            font-style: normal;
+            color: var(--ink-3);
+            font-weight: 500;
+            font-size: 12.5px;
+        }
+
+        .bar a.back {
+            font-size: 13px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 7px 14px;
+            color: var(--ink-2);
+            background: var(--surface);
+        }
+
+        .bar a.back:hover {
+            border-color: var(--mint);
+            color: var(--mint-ink);
+        }
+
+        header.top {
+            padding: 18px 0 26px;
+            border-bottom: 1px solid var(--line-soft);
+            margin-bottom: 30px;
+        }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--mint);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: clamp(27px, 5vw, 33px);
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+
+        .lede {
+            margin: 0 0 12px;
+            color: var(--ink-2);
+            font-size: 16px;
+        }
+
+        .meta {
+            margin: 0;
+            font-size: 13px;
+            color: var(--ink-3);
+        }
+
+        .summary {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 20px 22px;
+            margin: 24px 0 34px;
+            box-shadow: 0 1px 2px rgba(14, 31, 26, 0.04), 0 6px 18px -12px rgba(14, 31, 26, 0.18);
+        }
+
+        .summary p {
+            margin: 0 0 10px;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .summary ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .summary li {
+            position: relative;
+            padding-left: 22px;
+            margin: 7px 0;
+            font-size: 14.5px;
+            color: var(--ink-2);
+        }
+
+        .summary li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--mint);
+            font-weight: 700;
+        }
+
+        .summary .en {
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px dashed var(--line);
+            font-size: 13.5px;
+            color: var(--ink-2);
+        }
+
+        nav.toc {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 18px 22px 20px;
+            margin-bottom: 40px;
+        }
+
+        nav.toc p {
+            margin: 0 0 10px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            color: var(--ink-3);
+            text-transform: uppercase;
+        }
+
+        nav.toc ol {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 14px;
+            columns: 2;
+            column-gap: 22px;
+        }
+
+        nav.toc li {
+            margin: 4px 0;
+            break-inside: avoid;
+            color: var(--ink-2);
+        }
+
+        nav.toc a {
+            border: 0;
+            color: var(--ink-2);
+        }
+
+        nav.toc a:hover {
+            color: var(--mint-ink);
+        }
+
+        section {
+            margin: 0 0 38px;
+        }
+
+        h2 {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            margin: 0 0 12px;
+            font-size: 19px;
+            line-height: 1.45;
+            letter-spacing: -0.01em;
+        }
+
+        h2 .num {
+            flex: none;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--mint-ink);
+            background: var(--mint-soft);
+            border-radius: 7px;
+            padding: 2px 8px;
+            transform: translateY(-2px);
+        }
+
+        h3 {
+            margin: 22px 0 8px;
+            font-size: 15.5px;
+        }
+
+        p {
+            margin: 0 0 13px;
+            color: var(--ink-2);
+            font-size: 15.5px;
+        }
+
+        ul.list,
+        ol.list {
+            margin: 0 0 15px;
+            padding-left: 20px;
+            color: var(--ink-2);
+            font-size: 15.5px;
+        }
+
+        ul.list li,
+        ol.list li {
+            margin: 7px 0;
+        }
+
+        strong {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        code {
+            font-family: var(--mono);
+            font-size: 13px;
+            background: var(--mint-soft);
+            color: var(--mint-ink);
+            padding: 1px 5px;
+            border-radius: 5px;
+        }
+
+        .note {
+            background: var(--mint-soft);
+            border-left: 3px solid var(--mint);
+            border-radius: 0 14px 14px 0;
+            padding: 15px 18px;
+            margin: 18px 0;
+        }
+
+        .note p {
+            margin: 0;
+            color: #14473a;
+            font-size: 14.5px;
+        }
+
+        .note p + p {
+            margin-top: 8px;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--surface);
+            margin-bottom: 16px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            min-width: 460px;
+            font-size: 14px;
+        }
+
+        th,
+        td {
+            padding: 11px 14px;
+            text-align: left;
+            vertical-align: top;
+            border-bottom: 1px solid var(--line-soft);
+            color: var(--ink-2);
+        }
+
+        th {
+            background: var(--surface-2);
+            color: var(--ink);
+            font-weight: 700;
+            font-size: 12.5px;
+            white-space: nowrap;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        footer {
+            margin-top: 44px;
+            padding-top: 22px;
+            border-top: 1px solid var(--line);
+            color: var(--ink-3);
+            font-size: 13.5px;
+        }
+
+        footer .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 12px;
+            font-size: 13.5px;
+        }
+
+        footer .links a {
+            border: 0;
+            font-weight: 600;
+        }
+
+        footer p {
+            margin: 0 0 4px;
+            color: var(--ink-3);
+            font-size: 13px;
+        }
+
+        @media (max-width: 560px) {
+            body {
+                font-size: 16px;
+            }
+
+            nav.toc ol {
+                columns: 1;
+            }
+
+            .brand em {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bar">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AI</span>AIorSI
+            <em>Scientific Translator</em></a>
+        <a class="back" href="index.html">홈으로</a>
+    </div>
+
+    <div class="wrap">
+        <header class="top">
+            <p class="eyebrow">Privacy Policy</p>
+            <h1>개인정보처리방침</h1>
+            <p class="lede">
+                이 방침은 <code>jjoljjol.github.io</code>와 그 아래 모든 페이지(카페인 수면 타이머, AIorSI 소개
+                사이트, 앱 안내 페이지)에 적용됩니다. 이 사이트들은 <strong>회원가입이 없고, 운영자의 서버나
+                데이터베이스도 없습니다.</strong> 정보가 오갈 수 있는 몇 지점과, Google 광고가 쿠키를 쓰는 방식만
+                정확히 적어 두었습니다.
+            </p>
+            <p class="meta">시행일 2026년 12월 8일 · 버전 1.0 · 문의 <a
+                    href="mailto:jbpark1121@gmail.com">jbpark1121@gmail.com</a></p>
+        </header>
+
+        <div class="summary">
+            <p>한 줄 요약</p>
+            <ul>
+                <li><strong>사이트가 직접 모으는 개인정보는 없습니다.</strong> 계정, 뉴스레터, 자체 분석 도구를 두지
+                    않습니다.</li>
+                <li><strong>게시판은 공개됩니다.</strong> 글은 GitHub Issues라서 작성자 아이디와 함께 누구나 볼 수
+                    있습니다.</li>
+                <li><strong>베타 신청은 Google Form</strong>으로 접수되며, 클로즈드 테스트 초대에만 사용합니다.</li>
+                <li><strong>광고는 Google AdSense</strong>입니다. 광고가 표시될 때 Google이 쿠키를 사용하며, Google
+                    광고 설정에서 맞춤 광고를 끌 수 있습니다.</li>
+            </ul>
+            <div class="en">
+                <strong>In short (English)</strong> — These pages collect nothing on their own: no accounts, no
+                newsletter, no analytics script. The board is a public GitHub issue list, the beta form is a Google
+                Form used only to send closed-test invites, and advertising, when it runs, is Google AdSense with its
+                own cookies that you can turn off in Google Ads Settings.
+            </div>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+            <p>목차</p>
+            <ol>
+                <li><a href="#s1">운영자와 적용 범위</a></li>
+                <li><a href="#s2">수집하지 않는 정보</a></li>
+                <li><a href="#s3">브라우저에 저장되는 정보</a></li>
+                <li><a href="#s4">공개 게시판(GitHub Issues)</a></li>
+                <li><a href="#s5">베타 신청 폼</a></li>
+                <li><a href="#s6">이메일 문의</a></li>
+                <li><a href="#s7">Google AdSense와 쿠키</a></li>
+                <li><a href="#s8">맞춤형 광고 거부 방법</a></li>
+                <li><a href="#s9">호스팅과 접속 기록</a></li>
+                <li><a href="#s10">외부 링크와 앱</a></li>
+                <li><a href="#s11">아동의 개인정보</a></li>
+                <li><a href="#s12">이용자의 권리</a></li>
+                <li><a href="#s13">방침의 변경</a></li>
+            </ol>
+        </nav>
+
+        <section id="s1">
+            <h2><span class="num">01</span>운영자와 적용 범위</h2>
+            <p>
+                이 사이트들은 개인 <strong>AIorSI</strong>(박종봉)가 운영합니다. 정적 HTML·CSS·JavaScript 파일을
+                GitHub Pages로 제공하는 구조이며, 운영자의 서버나 데이터베이스는 없습니다.
+            </p>
+            <p>적용 범위는 다음과 같습니다.</p>
+            <ul class="list">
+                <li><code>jjoljjol.github.io/</code> — 이 허브 페이지와 이 방침</li>
+                <li><code>jjoljjol.github.io/my-homepage/</code> — AIorSI 영문 소개 사이트와 앱 안내 페이지</li>
+                <li><code>jjoljjol.github.io/C-H-N-O-Timer/</code> — 카페인 수면 타이머와 그 문서(가이드·소개·약관)
+                </li>
+            </ul>
+            <p>
+                Tailradar와 Heart-beat 앱 자체의 개인정보 처리는 각 앱의 방침을 따릅니다. 앱 안에서 다루는 정보와
+                웹사이트에서 다루는 정보는 다릅니다.
+            </p>
+        </section>
+
+        <section id="s2">
+            <h2><span class="num">02</span>수집하지 않는 정보</h2>
+            <p>사이트에는 회원가입, 로그인, 뉴스레터, 댓글 계정, 자체 통계 도구가 없습니다. 따라서 다음 정보를 받지
+                않습니다.</p>
+            <ul class="list">
+                <li>이름·이메일·전화번호·주소를 입력받는 자체 폼</li>
+                <li>위치 정보, 카메라·마이크 접근, 연락처, 파일</li>
+                <li>계정 비밀번호, 결제 정보</li>
+                <li>운영자가 직접 설치한 분석·추적 스크립트(히트맵, 세션 녹화 포함)</li>
+            </ul>
+            <p>
+                카페인 타이머에서 입력하는 나이·몸무게·음료 기록은 개인을 식별하지 않는 계산용 값이며, 이용자의
+                브라우저 안에서만 쓰입니다(3항).
+            </p>
+        </section>
+
+        <section id="s3">
+            <h2><span class="num">03</span>브라우저에 저장되는 정보</h2>
+            <p>
+                카페인 수면 타이머는 설정과 기록을 <strong>localStorage</strong>(키 접두사 <code>chno.</code>)에
+                저장합니다. 서버로 전송되지 않으며, 운영자도 볼 수 없습니다.
+            </p>
+            <div class="table-scroll">
+                <table>
+                    <caption>저장 항목</caption>
+                    <thead>
+                        <tr>
+                            <th>항목</th>
+                            <th>내용</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>설정</td>
+                            <td>나이, 몸무게, 카페인 민감도, 취침 예정 시각, 반감기, 숙면 임계값, 알림음 사용 여부</td>
+                        </tr>
+                        <tr>
+                            <td>오늘 기록</td>
+                            <td>마신 음료 이름·용량·카페인 양·마신 시각</td>
+                        </tr>
+                        <tr>
+                            <td>편의 정보</td>
+                            <td>즐겨찾기, 최근 마신 음료, 마지막으로 고른 사이즈, 안내 모달을 본 날짜</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                다른 페이지(허브, 소개 사이트)는 브라우저 저장소에 아무것도 쓰지 않습니다. 저장된 값은 타이머 앱의
+                설정 → <strong>“모든 기록·설정 초기화”</strong> 또는 브라우저의 사이트 데이터 삭제로 지울 수 있습니다.
+            </p>
+        </section>
+
+        <section id="s4">
+            <h2><span class="num">04</span>공개 게시판(GitHub Issues)</h2>
+            <p>
+                AIorSI 소개 사이트의 “Board”는 기술적으로 <strong>공개 GitHub 저장소의 이슈 목록</strong>입니다.
+                페이지를 열면 브라우저가 GitHub의 공개 API에서 목록을 가져오며, 그 요청에서 운영자에게 따로 전달되는
+                정보는 없습니다.
+            </p>
+            <p>게시판에 글을 쓰거나 댓글을 달면 GitHub 계정으로 작성하게 되고, 다음이 공개됩니다.</p>
+            <ul class="list">
+                <li>GitHub 사용자 이름, 프로필 이미지, 작성한 글, 작성 시각 — 검색엔진에 노출될 수 있습니다</li>
+                <li>글은 GitHub에서 삭제할 때까지 남으며, 삭제하면 이 사이트에서도 사라집니다</li>
+                <li>해당 내용과 계정에는 GitHub의 약관과 개인정보처리방침이 함께 적용됩니다</li>
+            </ul>
+            <div class="note">
+                <p>게시판에는 주소, 전화번호, 건강 정보, 개인정보가 담긴 스크린샷처럼 공개되면 곤란한 내용을 올리지
+                    마세요. 공개 글은 운영자에게 보내는 비공개 메시지가 아닙니다.</p>
+            </div>
+        </section>
+
+        <section id="s5">
+            <h2><span class="num">05</span>베타 신청 폼</h2>
+            <p>
+                Tailradar와 Heart-beat은 Google Play 클로즈드 테스트를 준비하고 있습니다. “베타 신청” 버튼은
+                <strong>Google Form</strong>을 열고, 입력한 닉네임과 Google Play에 로그인된 Gmail 주소가 Google의
+                폼 서비스를 거쳐 운영자의 Google 계정으로 전달됩니다.
+            </p>
+            <ul class="list">
+                <li><strong>목적</strong> — 신청한 앱의 클로즈드 테스트 초대 링크를 보내고, 테스트 실패 여부를 확인하는
+                    데만 사용합니다.</li>
+                <li><strong>보관</strong> — 해당 앱의 클로즈드 테스트가 끝나면 삭제합니다. 그 전에 지워 달라고
+                    요청하시면 바로 삭제합니다.</li>
+                <li><strong>제3자</strong> — 폼 제공자인 Google. 판매·공개·메일링 리스트 등록은 하지 않습니다.</li>
+                <li>폼 대신 이메일로 신청하셔도 되고, 언제든 테스터 목록에서 빼 달라고 요청할 수 있습니다.</li>
+            </ul>
+        </section>
+
+        <section id="s6">
+            <h2><span class="num">06</span>이메일 문의</h2>
+            <p>
+                <a href="mailto:jbpark1121@gmail.com">jbpark1121@gmail.com</a>으로 메일을 보내면 주소, 본문, 첨부한
+                파일이 운영자에게 전달됩니다. 답변을 위한 목적으로만 사용하고, 대화가 끝난 뒤 1년 이내에 삭제합니다.
+                더 빨리 지우고 싶으면 말씀해 주세요.
+            </p>
+        </section>
+
+        <section id="s7">
+            <h2><span class="num">07</span>Google AdSense와 쿠키</h2>
+            <p>
+                사이트 운영 비용을 충당하기 위해 <strong>Google AdSense</strong> 광고를 게재합니다. 광고가 표시될 때
+                Google과 제휴 광고 사업자는 쿠키·웹 비콘·기기 식별자를 사용해 다음을 처리할 수 있습니다.
+            </p>
+            <ul class="list">
+                <li>광고 게재, 빈도 제한, 노출·클릭 측정</li>
+                <li>이 사이트와 다른 사이트의 이전 방문 기록에 기반한 맞춤형 광고</li>
+                <li>접속한 페이지 주소, 접속 시각, IP 기반의 대략적인 지역, 브라우저·기기 종류, 언어 설정</li>
+            </ul>
+            <p>Google의 광고 쿠키 사용 방식은 아래 문서에서 확인할 수 있습니다.</p>
+            <ul class="list">
+                <li><a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank"
+                        rel="noopener noreferrer">Google 광고 기술 정책</a></li>
+                <li><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google
+                        개인정보처리방침</a></li>
+            </ul>
+            <p>
+                유럽경제지역(EEA)·영국·스위스에서 접속하면 Google이 인증한 동의 관리 플랫폼(CMP)이 쿠키와 맞춤형 광고에
+                대한 동의를 먼저 묻습니다. 동의하지 않아도 페이지의 모든 내용과 카페인 타이머의 계산 기능은 그대로
+                이용할 수 있습니다.
+            </p>
+            <p>
+                광고 게재 여부는 <code>/ads.txt</code> 파일로 사이트 소유와 판매 권한을 명시합니다. 광고가 게재되지
+                않는 기간에는 광고 쿠키도 설정되지 않습니다.
+            </p>
+        </section>
+
+        <section id="s8">
+            <h2><span class="num">08</span>맞춤형 광고 거부 방법</h2>
+            <ul class="list">
+                <li><strong>Google 광고 설정</strong> — <a href="https://adssettings.google.com/" target="_blank"
+                        rel="noopener noreferrer">adssettings.google.com</a>에서 “맞춤 광고” 사용 중지</li>
+                <li><strong>브라우저 설정</strong> — 쿠키 차단 또는 사이트별 쿠키 삭제</li>
+                <li><strong>업계 공동 옵트아웃</strong> — <a href="https://www.aboutads.info/choices/" target="_blank"
+                        rel="noopener noreferrer">aboutads.info/choices</a>, <a
+                        href="https://www.youronlinechoices.eu/" target="_blank"
+                        rel="noopener noreferrer">youronlinechoices.eu</a></li>
+                <li><strong>모바일 광고 ID</strong> — 안드로이드 설정 → Google → 광고에서 ID 삭제·재설정</li>
+            </ul>
+            <p>맞춤 광고를 꺼도 광고는 표시되지만, 관심사와 무관한 광고가 나옵니다. 쿠키를 모두 차단해도 사이트 내용은
+                그대로 보입니다.</p>
+        </section>
+
+        <section id="s9">
+            <h2><span class="num">09</span>호스팅과 접속 기록</h2>
+            <p>
+                사이트는 <strong>GitHub Pages</strong>로 제공됩니다. 모든 호스트와 마찬가지로 GitHub는 페이지 전달,
+                보안 유지, 남용 방지를 위해 IP 주소·브라우저 정보·요청 시각 같은 접속 데이터를 처리할 수 있습니다.
+                이 처리는 <a
+                    href="https://docs.github.com/ko/site-policy/privacy-policies/github-general-privacy-statement"
+                    target="_blank" rel="noopener noreferrer">GitHub의 개인정보처리방침</a>을 따르며, 운영자는 해당
+                로그에 접근할 수 없습니다.
+            </p>
+        </section>
+
+        <section id="s10">
+            <h2><span class="num">10</span>외부 링크와 앱</h2>
+            <p>
+                페이지에는 YouTube, GitHub, Google Play, Google Forms, 각 앱의 방침으로 연결되는 링크가 있습니다.
+                링크를 누르면 해당 사이트의 방침이 적용되고, 그 사이트가 쿠키를 설정할 수 있습니다(예: YouTube).
+                운영자는 그 사이트의 처리 방식에 책임지지 않습니다.
+            </p>
+        </section>
+
+        <section id="s11">
+            <h2><span class="num">11</span>아동의 개인정보</h2>
+            <p>
+                이 사이트는 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동으로부터 개인정보를 수집하지 않습니다.
+                Heart-beat 앱은 만 18세 이상을 대상으로 합니다. 아동의 정보가 이메일이나 베타 폼을 통해 전달되었다고
+                판단되면 알려 주세요. 확인 후 지체 없이 삭제합니다.
+            </p>
+        </section>
+
+        <section id="s12">
+            <h2><span class="num">12</span>이용자의 권리</h2>
+            <p>운영자가 실제로 보관하는 정보는 매우 제한적입니다.</p>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>출처</th>
+                            <th>보관하는 것</th>
+                            <th>삭제 방법</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>이메일 문의</td>
+                            <td>주소와 대화 내용</td>
+                            <td>이메일로 요청 시 삭제</td>
+                        </tr>
+                        <tr>
+                            <td>베타 신청 폼</td>
+                            <td>닉네임, Gmail 주소</td>
+                            <td>요청 시 테스터 목록에서 삭제</td>
+                        </tr>
+                        <tr>
+                            <td>게시판 글</td>
+                            <td>GitHub 아이디와 글 내용</td>
+                            <td>GitHub에서 직접 삭제·수정</td>
+                        </tr>
+                        <tr>
+                            <td>타이머 기록</td>
+                            <td>브라우저에만 저장</td>
+                            <td>초기화 버튼 또는 사이트 데이터 삭제</td>
+                        </tr>
+                        <tr>
+                            <td>광고 쿠키</td>
+                            <td>Google이 보관(운영자 아님)</td>
+                            <td>Google 광고 설정 또는 브라우저 설정</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                열람·정정·삭제·처리 정지를 요청하려면 <a
+                    href="mailto:jbpark1121@gmail.com">jbpark1121@gmail.com</a>으로 연락해 주세요. 영업일 기준 72시간
+                안에 답변합니다. 개인정보 침해 상담은 개인정보침해 신고센터(국번 없이 118, privacy.kisa.or.kr) 또는
+                개인정보 분쟁조정위원회(1833-6972)를 이용할 수 있습니다.
+            </p>
+        </section>
+
+        <section id="s13">
+            <h2><span class="num">13</span>방침의 변경</h2>
+            <p>
+                방침이 바뀌면 이 페이지에 새 시행일과 함께 게시하고, 중요한 변경은 7일 전에 사이트 게시판을 통해
+                알립니다. 이전 버전은 이메일로 요청하시면 확인할 수 있습니다.
+            </p>
+            <p><strong>공고일 2026년 12월 8일 · 시행일 2026년 12월 8일</strong></p>
+        </section>
+
+        <footer>
+            <div class="links">
+                <a href="index.html">홈</a>
+                <a href="https://jjoljjol.github.io/C-H-N-O-Timer/">카페인 타이머</a>
+                <a href="https://jjoljjol.github.io/C-H-N-O-Timer/privacy.html">타이머 방침</a>
+                <a href="https://jjoljjol.github.io/my-homepage/">English site</a>
+                <a href="mailto:jbpark1121@gmail.com">문의</a>
+            </div>
+            <p>AIorSI · 개인정보처리방침 v1.0 · 2026년 12월 8일 시행</p>
+            <p>이 사이트는 개인 프로젝트이며 회사 서비스가 아닙니다.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
