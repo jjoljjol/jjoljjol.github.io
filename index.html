@@ -6,10 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AIorSI — 과학을 일상의 언어로 옮기는 사람 · 프로젝트 허브</title>
     <meta name="description"
-        content="AIorSI는 분자생물학 박사가 과학을 일상의 언어로 옮기고, 그 과정에서 만든 도구를 공개하는 프로젝트입니다. 카페인 수면 타이머(C·H·N·O), 반려견 산책 레이더(Tailradar), 블라인드 매칭 레이더(Heart-beat), Note9 Deck, Vocab Shorts Studio, Vocab 10K, 수학 공식 사전(Sigma Desk), 한국사·세계사 연대기(K-World Timeline)를 한곳에서 소개합니다." />
-    <meta name="author" content="AIorSI (Jongbong Park)">
+        content="AIorSI는 분자생물학 박사가 과학을 일상의 언어로 옮기고, 그 과정에서 만든 도구를 공개하는 프로젝트입니다. 브라우저에서 바로 쓰는 웹앱 네 개 — 카페인 수면 타이머(C·H·N·O Timer), 10,000개 단어·숙어·구문 암기(Vocab 10K), 초등부터 대학까지 수학 공식 사전(Sigma Desk), 한국사·세계사 동시 연대기(K-World Timeline) — 와 반려견 산책 레이더(Tailradar), 근거리 매칭 레이더(Heart-beat), Note9 Deck, Vocab Shorts Studio, BuiltinAI를 링크와 함께 정리했습니다." />
+    <meta name="author" content="AIorSI">
     <meta name="theme-color" content="#f7faf8">
     <link rel="canonical" href="https://jjoljjol.github.io/">
+    <link rel="alternate" hreflang="ko" href="https://jjoljjol.github.io/">
+    <link rel="alternate" hreflang="en" href="https://jjoljjol.github.io/my-homepage/">
+    <link rel="alternate" hreflang="x-default" href="https://jjoljjol.github.io/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="AIorSI — Scientific Translator &amp; Indie Builder">
     <meta property="og:description"
@@ -375,6 +378,35 @@
             margin-top: 24px;
         }
 
+        .group-head {
+            grid-column: 1 / -1;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 4px 12px;
+            margin: 18px 0 0;
+            padding-top: 18px;
+            border-top: 1px solid var(--line);
+        }
+
+        .group-head:first-child {
+            margin-top: 0;
+            padding-top: 0;
+            border-top: 0;
+        }
+
+        .group-head h3 {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            color: var(--ink);
+        }
+
+        .group-head p {
+            font-size: 13.5px;
+            color: var(--ink-3);
+        }
+
         .project {
             display: flex;
             flex-direction: column;
@@ -481,6 +513,10 @@
 
         .project.terra {
             border-top: 3px solid #b3543f;
+        }
+
+        .project.slate {
+            border-top: 3px solid #4b6273;
         }
 
         /* ---------- guide teaser ---------- */
@@ -670,8 +706,8 @@
             <h1 id="hero-title">논문 속 문장을,<br /><span>오늘 쓸 수 있는 말로.</span></h1>
             <p class="hero-tagline">
                 AIorSI는 분자생물학 박사가 운영하는 개인 프로젝트입니다. 실험실의 지식을 짧은 영상과 글로 옮기고,
-                그 과정에서 필요해 직접 만든 작은 도구들을 공개합니다. 지금은 카페인 반감기 타이머와 블루투스
-                거리 레이더 앱 두 가지를 다듬고 있습니다.
+                그 과정에서 필요해 직접 만든 작은 도구들을 공개합니다. 지금은 브라우저에서 바로 쓰는 웹앱 네 개를
+                다듬고 있고, 블루투스 거리 레이더 앱 두 개는 스토어 출시를 준비하고 있습니다.
             </p>
             <div class="hero-actions">
                 <a class="btn btn-primary" href="https://jjoljjol.github.io/C-H-N-O-Timer/">카페인 수면 타이머 열기
@@ -700,11 +736,13 @@
                     창업자의 한 문장을 세포와 기계와 사람이 실제로 답할 수 있는 질문으로 옮기는 일입니다.
                 </p>
                 <p>
-                    이 사이트에는 그렇게 만들어진 것들이 모여 있습니다. 카페인 반감기로 잠들 시각을 계산하는
-                    웹앱, 블루투스 신호 세기만으로 50m 안의 상대를 찾는 앱 두 가지, 낡은 갤럭시 노트9를 노트북
-                    곁의 데크로 되살린 도구, 단어장을 세로형 학습 영상으로 바꾸는 스튜디오입니다. 공통점은
-                    하나입니다. <strong>서버 없이, 계정 없이, 가능한 한 개인정보를 만들지 않는 방식</strong>으로
-                    동작합니다.
+                    이 사이트에는 그렇게 만들어진 것들이 모여 있습니다. 브라우저에서 바로 여는 웹앱 네 개 —
+                    카페인 반감기로 잠들 시각을 계산하는 타이머, 단어 10,000개를 3초씩 넘기는 Vocab 10K, 150개
+                    수학 공식을 담은 Sigma Desk, 한국사와 세계사를 한 화면에 세운 K-World Timeline — 와, 블루투스
+                    신호 세기만으로 50m 안의 상대를 찾는 앱 두 개, 낡은 갤럭시 노트9를 노트북 곁의 데크로 되살린
+                    도구, 단어장을 세로형 학습 영상으로 바꾸는 스튜디오, 노트북의 OS를 말로 부리는 BuiltinAI까지
+                    있습니다. 공통점은 하나입니다. <strong>서버 없이, 계정 없이, 가능한 한 개인정보를 만들지 않는
+                        방식</strong>으로 동작합니다.
                 </p>
             </div>
             <div class="en-block">
@@ -712,9 +750,11 @@
                 <p>AIorSI is the independent studio of a molecular biologist turned science translator and builder.
                     The work moves a question from a paper, a lab notebook or a founder's pitch into something a cell,
                     a machine or a user can answer — and then ships the small tools that came out of it.</p>
-                <p>Everything here runs without accounts or my own servers: a caffeine half-life timer, two
-                    Bluetooth-only distance apps (Tailradar for dog walkers in Korea, Heart-beat for adults in
-                    Thailand and Singapore), a Note9-based desktop deck, and a vocabulary-to-video studio.</p>
+                <p>Everything here runs without accounts or my own servers: four browser apps (a caffeine
+                    half-life timer, a 10,000-card vocabulary trainer, a 150-formula maths atlas and a Korea–world
+                    timeline), two Bluetooth-only distance apps (Tailradar for dog walkers in Korea, Heart-beat for
+                    adults in Thailand and Singapore), a Note9-based desktop deck, a vocabulary-to-video studio, and
+                    an OS-level desktop agent.</p>
             </div>
         </section>
 
@@ -723,11 +763,19 @@
             <p class="section-label">Projects</p>
             <h2 id="projects-title">지금 만들고 있는 것들.</h2>
             <p class="section-sub">
-                여덟 개의 프로젝트가 있습니다. 웹에서 바로 쓰는 것 네 개, 스토어 출시를 준비하는 앱 두 개,
-                오픈소스 도구 두 개입니다. 각 카드의 링크에서 실제 앱이나 저장소로 이동합니다.
+                아홉 개의 프로젝트가 있습니다. 설치 없이 브라우저에서 바로 쓰는 웹앱 네 개, 안드로이드 스토어
+                출시를 준비하는 앱 두 개, 오픈소스로 공개한 도구 세 개입니다. 각 카드의 링크에서 앱을 열거나
+                저장소로 이동할 수 있습니다.
             </p>
 
             <div class="project-grid">
+
+            <div class="group-head">
+                <h3>웹앱 · 설치도 가입도 없이</h3>
+                <p>열면 바로 쓰고, 기록은 브라우저 안에만 남습니다. 홈 화면에 설치하면 오프라인에서도 열립니다.</p>
+            </div>
+
+
                 <article class="project amber">
                     <div class="kicker">
                         <span class="pill">웹앱</span>
@@ -746,6 +794,73 @@
                             rel="noopener noreferrer">GitHub ↗</a>
                     </div>
                 </article>
+
+                <article class="project sky">
+                    <div class="kicker">
+                        <span class="pill">웹앱</span>
+                        <span class="pill">무료 · 설치 없음</span>
+                    </div>
+                    <h3>Vocab 10K <span>3초 플래시 암기 · 단어·숙어·구문 10,000개</span></h3>
+                    <p>
+                        단어 7,600개, 숙어·구동사 1,329개, 구문·패턴 1,071개를 3초 카운트다운 플래시카드로 외웁니다.
+                        카드마다 간격 반복으로 복습 시점을 10분에서 90일까지 다시 계산하고, 틀린 카드는 오답노트에
+                        모입니다. 원하는 표현은 내 단어장에 넣을 수 있고, 넣기 전에 10,000개 전체와 겹치는지 바로
+                        확인해 줍니다. 회원가입 없이 학습 기록은 기기에만 남고, 홈 화면에 설치하면 오프라인에서도
+                        열립니다.
+                    </p>
+                    <div class="links">
+                        <a class="solid" href="https://jjoljjol.github.io/vocab-10k/">앱 열기</a>
+                        <a href="https://jjoljjol.github.io/vocab-10k/guide.html">3초 암기 가이드</a>
+                        <a href="https://github.com/jjoljjol/vocab-10k" target="_blank"
+                            rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </article>
+
+                <article class="project teal">
+                    <div class="kicker">
+                        <span class="pill">웹앱</span>
+                        <span class="pill">무료 · 설치 없음</span>
+                    </div>
+                    <h3>Sigma Desk <span>초등부터 대학까지 수학 공식 사전</span></h3>
+                    <p>
+                        사칙연산의 법칙에서 선형대수·미분방정식까지 150개의 수학 공식을 카드로 정리했습니다. 초등 32,
+                        중등 30, 고등 51, 대학 37개를 33개 단원으로 묶었고, 과정 탭과 단원 칩으로 범위를 좁히며
+                        공식 이름·영문명·기호로도 찾습니다. 공식을 가린 채 스스로 떠올리는 암기 모드, 해설 가리기,
+                        즐겨찾기와 최근 본 공식을 지원하고, 모든 수식은 KaTeX로 렌더링됩니다. 기록은 기기에만 남고,
+                        설치하면 오프라인에서도 열립니다.
+                    </p>
+                    <div class="links">
+                        <a class="solid" href="https://jjoljjol.github.io/sigma-desk/">앱 열기</a>
+                        <a href="https://github.com/jjoljjol/sigma-desk" target="_blank"
+                            rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </article>
+
+                <article class="project terra">
+                    <div class="kicker">
+                        <span class="pill">웹앱</span>
+                        <span class="pill">무료 · 설치 없음</span>
+                    </div>
+                    <h3>K-World Timeline <span>한국사·세계사 동시 연대기</span></h3>
+                    <p>
+                        구석기 시대부터 오늘까지 한국사 174건을 시간축으로 세우고, 같은 무렵의 세계사 92건을
+                        오른쪽에 나란히 놓았습니다. 세종의 훈민정음(1443) 옆에 구텐베르크의 금속 활자(1450년경)가
+                        놓이듯, 두 흐름을 한 화면에서 비교합니다. 수능 227건·공무원 187건의 출제 표시와 핵심빈출
+                        120건 필터, 사건명을 가리는 암기 모드, 연도·인물·키워드 검색을 갖췄고, 북마크와 학습 기록은
+                        기기에만 남습니다.
+                    </p>
+                    <div class="links">
+                        <a class="solid" href="https://jjoljjol.github.io/k-world-timeline/">연대기 열기</a>
+                        <a href="https://github.com/jjoljjol/k-world-timeline" target="_blank"
+                            rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </article>
+
+            <div class="group-head">
+                <h3>안드로이드 앱 · 출시 준비 중</h3>
+                <p>블루투스 신호 세기로 거리를 재고, 위치 좌표는 수집하지 않습니다. 지금은 클로즈드 테스트 신청을 받습니다.</p>
+            </div>
+
 
                 <article class="project mint">
                     <div class="kicker">
@@ -783,6 +898,12 @@
                     </div>
                 </article>
 
+            <div class="group-head">
+                <h3>오픈소스 도구</h3>
+                <p>직접 쓰려고 만든 것들을 공개했습니다. 계정도 서버도 거치지 않고 내 기기에서 돌아갑니다.</p>
+            </div>
+
+
                 <article class="project lav">
                     <div class="kicker">
                         <span class="pill">오픈소스</span>
@@ -819,61 +940,20 @@
                     </div>
                 </article>
 
-                <article class="project sky">
+                <article class="project slate">
                     <div class="kicker">
-                        <span class="pill">웹앱</span>
-                        <span class="pill">무료 · 설치 없음</span>
+                        <span class="pill">오픈소스</span>
+                        <span class="pill">Python · CachyOS</span>
                     </div>
-                    <h3>Vocab 10K <span>3초 플래시 암기 · 단어·숙어·구문 10,000개</span></h3>
+                    <h3>BuiltinAI <span>노트북의 OS를 말로 부리는 데스크톱 에이전트</span></h3>
                     <p>
-                        단어 7,600개, 숙어·구동사 1,329개, 구문·패턴 1,071개를 3초 카운트다운 플래시카드로 외웁니다.
-                        카드마다 간격 반복으로 복습 시점을 10분에서 90일까지 다시 계산하고, 틀린 카드는 오답노트에
-                        모입니다. 원하는 표현은 내 단어장에 넣을 수 있고, 넣기 전에 10,000개 전체와 겹치는지 바로
-                        확인해 줍니다. 회원가입 없이 학습 기록은 기기에만 남고, 홈 화면에 설치하면 오프라인에서도
-                        열립니다.
+                        터미널 안의 파일만 만지는 코딩 에이전트와 달리 OS 전체를 다룹니다. 앱 실행, 창 이동,
+                        워크스페이스 전환, 볼륨·밝기·Wi-Fi를 말로 시키면 hyprctl 허용 목록과 안전 게이트를 거쳐
+                        실행합니다. 원격 에이전트로 보내는 경로와 Ollama 로컬 모델로 처리하는 경로가 같은 손과 같은
+                        안전 규칙을 공유해서, 네트워크가 없을 때는 7B 로컬 모델로 이어서 쓸 수 있습니다.
                     </p>
                     <div class="links">
-                        <a class="solid" href="https://jjoljjol.github.io/vocab-10k/">앱 열기</a>
-                        <a href="https://jjoljjol.github.io/vocab-10k/guide.html">3초 암기 가이드</a>
-                        <a href="https://github.com/jjoljjol/vocab-10k" target="_blank"
-                            rel="noopener noreferrer">GitHub ↗</a>
-                    </div>
-                </article>
-
-                <article class="project teal">
-                    <div class="kicker">
-                        <span class="pill">웹앱</span>
-                        <span class="pill">무료 · 설치 없음</span>
-                    </div>
-                    <h3>Sigma Desk <span>초등부터 대학까지 수학 공식 사전</span></h3>
-                    <p>
-                        사칙연산의 법칙에서 선형대수·미분방정식까지 150개의 수학 공식을 카드로 정리했습니다. 과정
-                        탭과 단원 칩으로 범위를 좁히고, 공식 이름·영문명·기호로도 찾습니다. 공식을 가린
-                        채 스스로 떠올리는 암기 모드, 해설 가리기, 즐겨찾기와 최근 본 공식을 지원하고, 모든 수식은
-                        KaTeX로 렌더링됩니다. 기록은 기기에만 남고, 설치하면 오프라인에서도 열립니다.
-                    </p>
-                    <div class="links">
-                        <a class="solid" href="https://jjoljjol.github.io/sigma-desk/">앱 열기</a>
-                        <a href="https://github.com/jjoljjol/sigma-desk" target="_blank"
-                            rel="noopener noreferrer">GitHub ↗</a>
-                    </div>
-                </article>
-
-                <article class="project terra">
-                    <div class="kicker">
-                        <span class="pill">웹앱</span>
-                        <span class="pill">무료 · 설치 없음</span>
-                    </div>
-                    <h3>K-World Timeline <span>한국사·세계사 동시 연대기</span></h3>
-                    <p>
-                        구석기 시대부터 오늘까지 한국사 174건을 시간축으로 세우고, 같은 무렵의 세계사 92건을
-                        오른쪽에 나란히 놓았습니다. 세종의 훈민정음(1443) 옆에 구텐베르크의 금속 활자(1450년경)가
-                        놓이듯, 두 흐름을 한 화면에서 비교합니다. 수능·공무원 출제 표시와 핵심빈출 필터, 사건명을
-                        가리는 암기 모드, 연도·인물·키워드 검색을 갖췄고, 북마크와 학습 기록은 기기에만 남습니다.
-                    </p>
-                    <div class="links">
-                        <a class="solid" href="https://jjoljjol.github.io/k-world-timeline/">연대기 열기</a>
-                        <a href="https://github.com/jjoljjol/k-world-timeline" target="_blank"
+                        <a href="https://github.com/jjoljjol/BuiltinAI-public" target="_blank"
                             rel="noopener noreferrer">GitHub ↗</a>
                     </div>
                 </article>
@@ -933,7 +1013,7 @@
     <footer>
         <div class="wrap">
             <div class="foot-inner">
-                <span>© <span id="year">2026</span> AIorSI · Jongbong Park</span>
+                <span>© <span id="year">2026</span> AIorSI · Scientific Translator</span>
                 <nav class="foot-links" aria-label="사이트 정보">
                     <a href="privacy.html">개인정보처리방침</a>
                     <a href="https://jjoljjol.github.io/C-H-N-O-Timer/terms.html">이용약관</a>
