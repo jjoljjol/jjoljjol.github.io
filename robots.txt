@@ -17,3 +17,4 @@ Allow: /
 Sitemap: https://jjoljjol.github.io/sitemap.xml
 Sitemap: https://jjoljjol.github.io/my-homepage/sitemap.xml
 Sitemap: https://jjoljjol.github.io/C-H-N-O-Timer/sitemap.xml
+Sitemap: https://jjoljjol.github.io/sigma-desk/sitemap.xml
