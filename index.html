@@ -314,6 +314,49 @@
             font-size: 14.5px;
         }
 
+        /* ---------- notice ---------- */
+        .notice-card {
+            margin-top: 18px;
+            padding: 20px 22px;
+            background: var(--amber-soft);
+            border: 1px solid rgba(168, 100, 16, 0.22);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .notice-card .notice-tag {
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid rgba(168, 100, 16, 0.25);
+            color: var(--amber);
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .notice-card h2 {
+            margin: 0;
+            font-size: clamp(18px, 2.6vw, 22px);
+            letter-spacing: -0.01em;
+        }
+
+        .notice-card p {
+            margin: 10px 0 0;
+            max-width: 46em;
+            color: var(--ink-2);
+            font-size: 15px;
+        }
+
+        .notice-card .notice-case {
+            font-family: var(--mono);
+            font-size: 13.5px;
+            color: var(--ink-3);
+        }
+
         /* ---------- sections ---------- */
         section {
             padding: clamp(26px, 5vw, 44px) 0;
@@ -747,6 +790,7 @@
                 </span>
             </a>
             <nav class="site-nav" aria-label="주요 메뉴">
+                <a href="#notice">공지</a>
                 <a href="#projects">프로젝트</a>
                 <a href="#guide">카페인 가이드</a>
                 <a href="#about">소개</a>
@@ -781,6 +825,20 @@
                 <li><strong>Zero-GPS</strong>위치 좌표 없이 거리 재기</li>
                 <li><strong>Open source</strong>MIT · Apache-2.0</li>
             </ul>
+        </section>
+
+        <!-- Notice -->
+        <section class="wrap" id="notice" aria-labelledby="notice-title">
+            <div class="notice-card">
+                <span class="notice-tag">공지 · Notice</span>
+                <h2 id="notice-title">Google AI Pro Colab 유닛 미제공 문제 제기</h2>
+                <p>
+                    Google 도움말은 AI Pro에 Colab 컴퓨트 유닛 월 200개가 포함된다고 안내하지만, 실제 한국
+                    계정에서는 잔량 0개이고 프리미엄 GPU도 선택할 수 없습니다. 적용 국가 목록에 한국이 빠져
+                    있습니다. 구글 고객지원에 항의를 제출했고<span class="notice-case">(케이스 ID 3-9162000041953)</span>,
+                    공정거래위원회와 한국소비자원 민원도 진행 중입니다.
+                </p>
+            </div>
         </section>
 
         <!-- About -->
