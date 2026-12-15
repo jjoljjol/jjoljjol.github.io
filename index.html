@@ -72,7 +72,20 @@
         html {
             -webkit-text-size-adjust: 100%;
             scroll-behavior: smooth;
-            scroll-padding-top: 80px;
+        }
+
+        /* 앵커 이동(#projects·#about 등) 시 제목이 상단 sticky 헤더에 가리지 않게 한다.
+           모바일(≤720px)은 헤더가 두 줄로 접혀 약 126px, 데스크톱은 64px이다. */
+        main[id],
+        section[id] {
+            scroll-margin-top: 134px;
+        }
+
+        @media (min-width: 901px) {
+            main[id],
+            section[id] {
+                scroll-margin-top: 76px;
+            }
         }
 
         body {
