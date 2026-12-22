@@ -20,3 +20,4 @@ Sitemap: https://jjoljjol.github.io/C-H-N-O-Timer/sitemap.xml
 Sitemap: https://jjoljjol.github.io/sigma-desk/sitemap.xml
 Sitemap: https://jjoljjol.github.io/vocab-10k/sitemap.xml
 Sitemap: https://jjoljjol.github.io/k-world-timeline/sitemap.xml
+Sitemap: https://jjoljjol.github.io/parking-radar/sitemap.xml
